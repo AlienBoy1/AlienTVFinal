@@ -2,6 +2,6 @@
     <style name="Theme.Nefis" parent="@style/Theme.Leanback" >
         <item name="android:windowAllowEnterTransitionOverlap">true</item>
         <item name="android:windowAllowReturnTransitionOverlap">true</item>
-        <item name="android:colorPrimary">#25A5C8</item>
+        <item name="android:colorPrimary">#F1D70F47</item>
     </style>
 </resources>
